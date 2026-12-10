@@ -1,0 +1,6 @@
+site_name: Moayad - Personal Resume
+theme:
+  name: material
+nav:
+  - Home: index.md
+  - Project Experience: projects.md
